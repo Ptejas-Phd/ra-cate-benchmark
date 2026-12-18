@@ -1,0 +1,147 @@
+{
+  "covariates": {
+    "age": {
+      "dist": "normal",
+      "median": 55.5,
+      "q1": 47.4,
+      "q3": 65.3,
+      "clip": [
+        18,
+        90
+      ],
+      "source": "R4RA Table 1, all patients"
+    },
+    "female": {
+      "dist": "bernoulli",
+      "p": 0.795,
+      "source": "R4RA Table 1: 128/161"
+    },
+    "duration_years": {
+      "dist": "lognormal",
+      "median": 9.0,
+      "q1": 4.0,
+      "q3": 19.0,
+      "clip": [
+        0.5,
+        50
+      ],
+      "source": "R4RA Table 1: median disease duration"
+    },
+    "cdai": {
+      "dist": "lognormal",
+      "median": 29.8,
+      "q1": 21.7,
+      "q3": 40.6,
+      "clip": [
+        10,
+        76
+      ],
+      "source": "R4RA Table 1: CDAI"
+    },
+    "crp_mg_l": {
+      "dist": "lognormal",
+      "median": 11.0,
+      "q1": 5.0,
+      "q3": 27.0,
+      "clip": [
+        0.5,
+        200
+      ],
+      "source": "R4RA Table 1: CRP"
+    },
+    "seropositive": {
+      "dist": "bernoulli",
+      "p": 0.87,
+      "source": "R4RA Table 1: RF or ACPA positive 140/161"
+    },
+    "bcell_score": {
+      "dist": "normal01",
+      "source": "Latent synovial B-cell module score (standardised); R4RA classifies at the median of the RNA-seq module"
+    }
+  },
+  "bcell_poor_prevalence": {
+    "value": 0.524,
+    "source": "R4RA text: 65 of 124 RNA-sequenced patients B-cell poor"
+  },
+  "copula_correlations": [
+    [
+      "age",
+      "duration_years",
+      0.3
+    ],
+    [
+      "cdai",
+      "crp_mg_l",
+      0.3
+    ],
+    [
+      "bcell_score",
+      "crp_mg_l",
+      0.25
+    ],
+    [
+      "bcell_score",
+      "duration_years",
+      -0.15
+    ],
+    [
+      "bcell_score",
+      "seropositive",
+      0.3
+    ]
+  ],
+  "rituximab_targets": {
+    "bcell_poor": {
+      "responders": 12,
+      "n": 33,
+      "source": "R4RA: rituximab, RNA-seq B-cell poor, CDAI50% wk16"
+    },
+    "bcell_rich": {
+      "responders": 15,
+      "n": 30,
+      "source": "R4RA: rituximab, RNA-seq B-cell rich, CDAI50% wk16"
+    }
+  },
+  "tocilizumab_targets": {
+    "bcell_poor": {
+      "responders": 20,
+      "n": 32,
+      "source": "R4RA: tocilizumab, RNA-seq B-cell poor, CDAI50% wk16"
+    },
+    "bcell_rich": {
+      "responders": 14,
+      "n": 29,
+      "source": "R4RA: tocilizumab, RNA-seq B-cell rich, CDAI50% wk16"
+    }
+  },
+  "prognostic_logodds_per_sd": {
+    "age": -0.1,
+    "female": -0.05,
+    "duration_years": -0.15,
+    "cdai": 0.1,
+    "crp_mg_l": 0.1,
+    "seropositive": 0.05
+  },
+  "heterogeneity_levels": {
+    "none": 0.0,
+    "moderate": 0.5,
+    "strong": 1.0
+  },
+  "sample_sizes": [
+    164,
+    500,
+    1000
+  ],
+  "biomarker_evaluable_n": {
+    "value": 124,
+    "source": "R4RA RNA-seq classes behind the four response rates: 33 + 30 + 32 + 29"
+  },
+  "replications": 100,
+  "test_set_size": 5000,
+  "decision_threshold_rd": 0.1,
+  "prob_bounds": [
+    0.01,
+    0.99
+  ],
+  "master_seed": 20261017
+}
