@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite it as below."
+title: "Recovering Conditional Treatment Effects Under Counterfactual Uncertainty: An Evidence-Calibrated Synthetic Benchmark for Biologic Selection in Rheumatoid Arthritis"
+authors:
+  - family-names: Tejas
+    given-names: Prabhu
+    affiliation: "Amrita Vishwa Vidyapeetham, Bengaluru"
+version: 1.0.0
+date-released: 2026-12-18
+repository-code: "https://github.com/Ptejas-Phd/ra-cate-benchmark"
+keywords:
+  - causal machine learning
+  - conditional average treatment effect
+  - heterogeneous treatment effects
+  - simulation benchmark
+  - rheumatoid arthritis
+  - rituximab
+  - tocilizumab
