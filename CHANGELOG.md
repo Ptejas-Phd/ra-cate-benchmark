@@ -2,6 +2,11 @@
 
 All notable work on this project, milestone by milestone. All data and results are simulated.
 
+## 1.0.1 (18 December 2026)
+
+### Project report
+- `docs/report/Project_Report_Prabhu_Tejas.pdf`: wording revised in plainer language; every number, table, figure and reference unchanged. Amrita logo on the front page; A4 paper; still 16 pages.
+
 ## 1.0.0 (18 December 2026)
 
 ### The project notebook
