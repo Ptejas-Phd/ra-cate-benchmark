@@ -1,0 +1,6 @@
+,PEHE (points),PEHE (points),PEHE (points),PEHE (points),Responders lost per 100,Responders lost per 100,Responders lost per 100,Responders lost per 100,"Everyone tocilizumab, lost per 100"
+Method,S-learner,T-learner,Causal forest,Trial average,S-learner,T-learner,Causal forest,Trial average,
+heterogeneity,,,,,,,,,
+none,10.0,22.4,10.4,7.6,5.9,3.63,1.53,1.28,0.0
+moderate,13.0,19.4,11.3,10.4,5.77,2.93,1.29,1.02,0.0
+strong,17.2,20.5,14.8,16.2,6.34,2.72,1.61,2.11,0.82

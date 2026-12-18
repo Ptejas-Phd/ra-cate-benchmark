@@ -1,0 +1,10 @@
+heterogeneity,n,S-learner,T-learner,Causal forest,Trial average,Everyone tocilizumab
+none,164,1.41,2.89,1.28,0.64,0.0
+none,500,0.51,1.36,0.2,0.0,0.0
+none,1000,0.18,0.6,0.14,0.0,0.0
+moderate,164,4.75,2.39,0.98,0.77,0.0
+moderate,500,0.38,1.51,0.34,0.0,0.0
+moderate,1000,0.26,0.89,0.34,0.0,0.0
+strong,164,4.42,2.21,1.33,1.46,0.82
+strong,500,1.46,0.94,0.72,0.82,0.82
+strong,1000,0.82,0.72,0.64,0.82,0.82

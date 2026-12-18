@@ -1,0 +1,25 @@
+Variant,n,Method,responders_lost_per_100,everyone_tocilizumab_lost_per_100,PEHE_points
+"Main design (step, 52%)",164,S-learner,4.42,0.82,16.9
+"Main design (step, 52%)",164,T-learner,2.21,0.82,18.47
+"Main design (step, 52%)",164,Causal forest,1.33,0.82,13.71
+"Main design (step, 52%)",164,Trial average,1.46,0.82,15.8
+"Main design (step, 52%)",1000,S-learner,0.82,0.82,15.59
+"Main design (step, 52%)",1000,T-learner,0.72,0.82,9.77
+"Main design (step, 52%)",1000,Causal forest,0.64,0.82,9.27
+"Main design (step, 52%)",1000,Trial average,0.82,0.82,14.21
+Smooth B-cell effect,164,S-learner,6.19,1.8,17.91
+Smooth B-cell effect,164,T-learner,2.52,1.8,17.78
+Smooth B-cell effect,164,Causal forest,1.84,1.8,13.73
+Smooth B-cell effect,164,Trial average,2.32,1.8,17.19
+Smooth B-cell effect,1000,S-learner,1.21,1.8,11.06
+Smooth B-cell effect,1000,T-learner,1.23,1.8,11.61
+Smooth B-cell effect,1000,Causal forest,0.97,1.8,8.06
+Smooth B-cell effect,1000,Trial average,1.8,1.8,15.55
+B-cell poor 35% (vs 52%),164,S-learner,5.35,1.12,14.93
+B-cell poor 35% (vs 52%),164,T-learner,2.43,1.12,21.44
+B-cell poor 35% (vs 52%),164,Causal forest,1.67,1.12,13.68
+B-cell poor 35% (vs 52%),164,Trial average,2.63,1.12,15.13
+B-cell poor 35% (vs 52%),1000,S-learner,1.4,1.12,12.38
+B-cell poor 35% (vs 52%),1000,T-learner,1.07,1.12,11.83
+B-cell poor 35% (vs 52%),1000,Causal forest,0.79,1.12,8.9
+B-cell poor 35% (vs 52%),1000,Trial average,1.12,1.12,13.67

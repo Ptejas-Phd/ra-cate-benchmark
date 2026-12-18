@@ -1,0 +1,10 @@
+heterogeneity,n,S-learner,T-learner,Causal forest,Trial average,Beats trial average?
+none,164,7.4,16.8,9.7,5.5,no
+none,500,6.3,10.2,5.2,3.3,no
+none,1000,6.5,7.5,5.1,2.7,no
+moderate,164,12.2,17.1,10.7,10.1,no
+moderate,500,9.8,12.5,8.1,8.0,no
+moderate,1000,8.8,9.7,7.7,7.6,no
+strong,164,16.9,18.5,13.7,15.8,yes
+strong,500,15.7,12.0,10.7,14.5,yes
+strong,1000,15.6,9.8,9.3,14.2,yes

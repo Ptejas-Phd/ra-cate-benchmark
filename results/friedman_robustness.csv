@@ -1,0 +1,7 @@
+Scenario,Friedman chi2,p,Mean rank S-learner,Mean rank T-learner,Mean rank Causal forest,Best (lowest PEHE rank),Nemenyi p (best vs others)
+"Main design (step, 52%), n = 164",111.74000000000001,5.444616513803472e-25,2.21,2.62,1.17,Causal forest,S-learner: 5.77e-13; T-learner: 0
+"Main design (step, 52%), n = 1000",157.57999999999993,6.052541429271655e-35,2.98,1.77,1.25,Causal forest,S-learner: 0; T-learner: 0.000691
+"Smooth B-cell effect, n = 164",108.77999999999997,2.391790459857227e-24,2.38,2.47,1.15,Causal forest,S-learner: 0; T-learner: 0
+"Smooth B-cell effect, n = 1000",121.1400000000001,4.952029590550904e-27,2.24,2.63,1.13,Causal forest,S-learner: 1.27e-14; T-learner: 0
+"B-cell poor 35% (vs 52%), n = 164",156.48000000000002,1.0490585698052006e-34,1.68,3.0,1.32,Causal forest,S-learner: 0.0294; T-learner: 0
+"B-cell poor 35% (vs 52%), n = 1000",135.92000000000007,3.057363030865906e-30,2.6,2.34,1.06,Causal forest,S-learner: 0; T-learner: 0

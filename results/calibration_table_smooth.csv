@@ -1,0 +1,12 @@
+Quantity,Role,Target,R4RA reference,Simulated,Criterion,Pass,Source
+"Age, years",input (R4RA median and IQR),55.5 (47.4–65.3),55.5 (47.4–65.3),55.5 (46.6–64.4),"median in IQR; Q1, Q3 within ±10% (max dev 1.8%)",True,"R4RA Table 1, all patients"
+"Disease duration, years",input (R4RA median and IQR),9.0 (4.0–19.0),9.0 (4.0–19.0),8.9 (4.1–19.5),"median in IQR; Q1, Q3 within ±10% (max dev 2.8%)",True,R4RA Table 1: median disease duration
+Baseline CDAI,input (R4RA median and IQR),29.8 (21.7–40.6),29.8 (21.7–40.6),29.8 (21.8–40.7),"median in IQR; Q1, Q3 within ±10% (max dev 0.3%)",True,R4RA Table 1: CDAI
+"CRP, mg/L",input (R4RA median and IQR),11.0 (5.0–27.0),11.0 (5.0–27.0),11.0 (4.8–25.7),"median in IQR; Q1, Q3 within ±10% (max dev 4.9%)",True,R4RA Table 1: CRP
+"Female, %",input (R4RA %),79.5,79.5,79.4,within ±5 points,True,R4RA Table 1: 128/161
+"RF or ACPA positive, %",input (R4RA %),87.0,87.0,87.0,within ±5 points,True,R4RA Table 1: RF or ACPA positive 140/161
+"B-cell poor (RNA-seq), %",input (R4RA %),52.4,52.4,52.4,within ±5 points of target,True,R4RA text: 65 of 124 RNA-sequenced patients B-cell poor
+"CDAI50% response, Rituximab, B-cell poor, %",solved (intercepts fitted to it),36.4 (12/33; 95% CI 22–53),36.4 (12/33; 95% CI 22–53),36.4,inside published 95% CI,True,"R4RA: rituximab, RNA-seq B-cell poor, CDAI50% wk16"
+"CDAI50% response, Rituximab, B-cell rich, %",solved (intercepts fitted to it),50.0 (15/30; 95% CI 33–67),50.0 (15/30; 95% CI 33–67),50.0,inside published 95% CI,True,"R4RA: rituximab, RNA-seq B-cell rich, CDAI50% wk16"
+"CDAI50% response, Tocilizumab, B-cell poor, %",solved (R4RA class difference added),62.5 (20/32; 95% CI 45–77),62.5 (20/32; 95% CI 45–77),62.5,inside published 95% CI,True,"R4RA: tocilizumab, RNA-seq B-cell poor, CDAI50% wk16"
+"CDAI50% response, Tocilizumab, B-cell rich, %",solved (R4RA class difference added),48.3 (14/29; 95% CI 31–66),48.3 (14/29; 95% CI 31–66),48.3,inside published 95% CI,True,"R4RA: tocilizumab, RNA-seq B-cell rich, CDAI50% wk16"

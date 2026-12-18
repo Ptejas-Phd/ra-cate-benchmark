@@ -1,0 +1,4 @@
+Scenario,Friedman chi2,p,Mean rank S-learner,Mean rank T-learner,Mean rank Causal forest,Best (lowest PEHE rank),Nemenyi p (best vs others)
+"None difference, n = 164",149.53999999999996,3.3713325067291555e-33,1.31,2.97,1.72,S-learner,T-learner: 0; Causal forest: 0.0105
+"Strong difference, n = 164",111.74000000000001,5.444616513803472e-25,2.21,2.62,1.17,Causal forest,S-learner: 5.77e-13; T-learner: 0
+"Strong difference, n = 1000",157.57999999999993,6.052541429271655e-35,2.98,1.77,1.25,Causal forest,S-learner: 0; T-learner: 0.000691

@@ -1,0 +1,23 @@
+{
+  "none_164": {
+    "S_rloss": {
+      "learning_rate": 0.1,
+      "max_depth": 1,
+      "n_estimators": 200
+    }
+  },
+  "strong_164": {
+    "S_rloss": {
+      "learning_rate": 0.1,
+      "max_depth": 1,
+      "n_estimators": 100
+    }
+  },
+  "strong_1000": {
+    "S_rloss": {
+      "learning_rate": 0.1,
+      "max_depth": 2,
+      "n_estimators": 200
+    }
+  }
+}
